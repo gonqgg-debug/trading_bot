@@ -1,0 +1,20 @@
+{"asctime": "2026-02-02 18:58:52,517", "name": "bot", "levelname": "INFO", "message": "Starting Funding Rate Arbitrage Bot"}
+{"asctime": "2026-02-02 18:58:57,372", "name": "bot", "levelname": "INFO", "message": "Running in PAPER TRADING mode"}
+{"asctime": "2026-02-02 18:58:57,372", "name": "bot", "levelname": "INFO", "message": "Bot initialized and running..."}
+{"asctime": "2026-02-02 18:58:57,372", "name": "bot", "levelname": "INFO", "message": "Scanning for opportunities..."}
+{"asctime": "2026-02-02 18:58:58,020", "name": "bot", "levelname": "INFO", "message": "Found: 1000X/USDT:USDT Funding: 10.0000% APY: 10950.00%"}
+{"asctime": "2026-02-02 18:58:58,401", "name": "bot", "levelname": "INFO", "message": "Found: 10000ELON/USDT:USDT Funding: -5.0000% APY: -5475.00%"}
+{"asctime": "2026-02-02 18:58:58,772", "name": "bot", "levelname": "INFO", "message": "Found: 10000QUBIC/USDT:USDT Funding: 5.0000% APY: 5475.00%"}
+{"asctime": "2026-02-02 18:58:59,143", "name": "bot", "levelname": "INFO", "message": "Found: 1000TAG/USDT:USDT Funding: 5.0000% APY: 5475.00%"}
+{"asctime": "2026-02-02 18:58:59,513", "name": "bot", "levelname": "INFO", "message": "Found: 4/USDT:USDT Funding: 5.0000% APY: 5475.00%"}
+{"asctime": "2026-02-02 19:04:00,328", "name": "bot", "levelname": "INFO", "message": "Closing exchanges..."}
+{"asctime": "2026-02-02 19:04:00,839", "name": "bot", "levelname": "INFO", "message": "Bot shutdown complete."}
+{"asctime": "2026-02-02 19:09:21,151", "name": "bot", "levelname": "INFO", "message": "Starting Funding Rate Arbitrage Bot"}
+{"asctime": "2026-02-02 19:09:25,673", "name": "bot", "levelname": "INFO", "message": "Running in PAPER TRADING mode"}
+{"asctime": "2026-02-02 19:09:25,673", "name": "bot", "levelname": "INFO", "message": "Bot initialized and running..."}
+{"asctime": "2026-02-02 19:09:25,673", "name": "bot", "levelname": "INFO", "message": "Scanning for opportunities..."}
+{"asctime": "2026-02-02 19:09:26,293", "name": "bot", "levelname": "INFO", "message": "Found: 1000X/USDT:USDT Funding: 10.0000% APY: 10950.00%"}
+{"asctime": "2026-02-02 19:09:26,663", "name": "bot", "levelname": "INFO", "message": "Found: 10000ELON/USDT:USDT Funding: -5.0000% APY: -5475.00%"}
+{"asctime": "2026-02-02 19:09:27,035", "name": "bot", "levelname": "INFO", "message": "Found: 10000QUBIC/USDT:USDT Funding: 5.0000% APY: 5475.00%"}
+{"asctime": "2026-02-02 19:09:27,400", "name": "bot", "levelname": "INFO", "message": "Found: 1000TAG/USDT:USDT Funding: 5.0000% APY: 5475.00%"}
+{"asctime": "2026-02-02 19:09:27,768", "name": "bot", "levelname": "INFO", "message": "Found: 4/USDT:USDT Funding: 5.0000% APY: 5475.00%"}

@@ -1,0 +1,10 @@
+trading:
+  funding_rate_threshold: 0.0003  # 0.03% minimum
+  min_position_usd: 100
+  max_position_usd: 5000
+  max_leverage: 3.0
+  check_interval_seconds: 300  # 5 minutes
+  liquidation_buffer: 0.15  # 15% margin buffer
+
+exchange:
+  default_sandbox: true

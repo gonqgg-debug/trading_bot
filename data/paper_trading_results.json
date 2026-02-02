@@ -1,0 +1,57 @@
+{
+  "performance": {
+    "initial_balance": 10000.0,
+    "current_balance": 9500.0,
+    "total_equity": 10000.0,
+    "total_return_pct": 0.0,
+    "max_drawdown_pct": 0.0,
+    "sharpe_ratio": 0,
+    "win_rate_pct": 0,
+    "total_trades": 0,
+    "active_positions": 5,
+    "total_funding_payments": 0
+  },
+  "funding_history": [],
+  "trades": [
+    {
+      "timestamp": "2026-02-02T23:09:26.663690+00:00",
+      "symbol": "1000X/USDT:USDT",
+      "action": "open",
+      "amount": 1725.625539257981,
+      "price": 0.05795,
+      "pnl": 0.0
+    },
+    {
+      "timestamp": "2026-02-02T23:09:27.035119+00:00",
+      "symbol": "10000ELON/USDT:USDT",
+      "action": "open",
+      "amount": 207468.87966804978,
+      "price": 0.000482,
+      "pnl": 0.0
+    },
+    {
+      "timestamp": "2026-02-02T23:09:27.400623+00:00",
+      "symbol": "10000QUBIC/USDT:USDT",
+      "action": "open",
+      "amount": 14448.779078167894,
+      "price": 0.006921,
+      "pnl": 0.0
+    },
+    {
+      "timestamp": "2026-02-02T23:09:27.768159+00:00",
+      "symbol": "1000TAG/USDT:USDT",
+      "action": "open",
+      "amount": 212.94718909710392,
+      "price": 0.4696,
+      "pnl": 0.0
+    },
+    {
+      "timestamp": "2026-02-02T23:09:28.136431+00:00",
+      "symbol": "4/USDT:USDT",
+      "action": "open",
+      "amount": 1886.7924528301887,
+      "price": 0.053,
+      "pnl": 0.0
+    }
+  ]
+}
